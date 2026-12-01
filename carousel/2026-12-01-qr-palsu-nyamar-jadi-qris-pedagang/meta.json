@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-01",
+  "slug": "2026-12-01-qr-palsu-nyamar-jadi-qris-pedagang",
+  "type": "follow_save",
+  "feature": null,
+  "cta": "simpan_follow_daekan_app",
+  "hook_angle": "threads_trending",
+  "threads_topic": "Stiker QR palsu nyamar jadi QRIS pedagang kecil",
+  "threads_signal": "4+ akun berbeda membahas modus stiker QR (terkait judi online) yang ditempel menutupi QRIS asli pedagang kaki lima, semuanya dalam ~1 jam terakhir, muncul di beberapa pencarian berbeda (viral banget & pencarian langsung soal modus ini). Diverifikasi via web search: fenomena QRIS palsu/QR judol memang berulang terjadi di Indonesia (kasus Bandung, kasus Pesanggrahan Jakarta, imbauan polisi & BI) meski bukan satu insiden tunggal yang baru diberitakan hari ini, sehingga angka spesifik tidak dipakai di carousel.",
+  "design": "v2",
+  "art": "tiles",
+  "slide_types": ["cover", "note", "note", "stat", "ui", "note", "note", "grid", "cta"],
+  "photo_ids": [],
+  "caption_hook": "Lagi ramai dibahas soal kode QR di warung kaki lima yang ternyata bukan punya pedagangnya.",
+  "repliz_schedule_id": null
+}
