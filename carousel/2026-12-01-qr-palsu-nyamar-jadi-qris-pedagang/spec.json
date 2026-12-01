@@ -1,0 +1,70 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "AWAS SEBELUM SCAN",
+   "headline": "Kode QR warung ini *bukan punya pedagangnya*",
+   "art": {
+    "kind": "tiles",
+    "icons": ["qr", "phone", "bolt"],
+    "labels": ["Kode", "Cek", "Awas"]
+   }
+  },
+  {
+   "type": "note",
+   "headline": "Ada stiker QR nempel di atas QR asli pedagang",
+   "body": "Pembeli mikir lagi bayar ke pedagang, padahal duitnya nyasar ke rekening lain"
+  },
+  {
+   "type": "note",
+   "headline": "Yang kena scan ternyata akun *orang lain*",
+   "body": "Stikernya ditempel diam-diam, nutupin kode asli di meja kasir"
+  },
+  {
+   "type": "stat",
+   "big": "4",
+   "label": "LANGKAH AMAN",
+   "headline": "4 langkah biar nggak gampang *ketipu*",
+   "body": "Hafalin sebelum keburu refleks scan QR sembarangan"
+  },
+  {
+   "type": "ui",
+   "headline": "Begini bedanya kode asli dan *tempelan* nakal",
+   "card_title": "Cek QR",
+   "card_meta": "Sebelum Bayar",
+   "rows": [
+    {"icon": "qr", "title": "Nama beda", "sub": "Nama toko di layar nggak sama", "tag": "Awas", "tone": "bad"},
+    {"icon": "check", "title": "Logo resmi", "sub": "Ada tulisan satu QR semua", "tag": "Aman", "tone": "ok"},
+    {"icon": "phone", "title": "Pakai app bank", "sub": "Jangan scan pakai kamera sembarangan", "tag": "Tips", "tone": "warn"}
+   ],
+   "caption": "Ilustrasi konsep kode QR asli vs palsu, bukan tampilan aplikasi tertentu"
+  },
+  {
+   "type": "note",
+   "headline": "Duit kamu bisa nyangkut di akun *gak dikenal*",
+   "body": "Pedagangnya juga rugi, orderan masuk tapi saldo nggak nambah"
+  },
+  {
+   "type": "note",
+   "headline": "Untungnya ini gampang dicek, asal *tau caranya*",
+   "body": "Simpan checklist-nya biar nggak keceplosan pas lagi buru-buru"
+  },
+  {
+   "type": "grid",
+   "stamp": "SIMPAN",
+   "headline": "Cek ini dulu *sebelum scan* QR",
+   "items": [
+    {"icon": "check", "text": "Cocokkan nama merchant di layar"},
+    {"icon": "qr", "text": "Curigai stiker tempelan yang ganjil"},
+    {"icon": "phone", "text": "Scan pakai app bank resmi"},
+    {"icon": "bolt", "text": "Ragu? Bayar cash dulu"}
+   ]
+  },
+  {
+   "type": "cta",
+   "headline": "Simpan ini biar *nggak ketinggalan* bahasan kayak gini",
+   "body": "Info kecil yang ternyata penting banget buat dompetmu",
+   "pill": "Simpan & follow @daekan.app"
+  }
+ ]
+}
