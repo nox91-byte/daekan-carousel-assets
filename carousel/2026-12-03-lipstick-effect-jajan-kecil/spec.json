@@ -1,0 +1,71 @@
+{
+  "theme": "paper",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "LAGI RAME DIBAHAS",
+      "headline": "LAGI *HEMAT* ABIS, KOK KOPI MASIH CHECKOUT?",
+      "art": {"kind": "none"}
+    },
+    {
+      "type": "note",
+      "headline": "Ternyata ini *bukan cuma kamu* yang gagal hemat",
+      "body": "Ada nama khusus buat kebiasaan ini. Istilahnya cukup ngena — dan asalnya dari masa krisis beneran.",
+      "doodle": "swipe"
+    },
+    {
+      "type": "stat",
+      "big": "2001",
+      "label": "TAHUN LAHIR",
+      "headline": "Istilahnya muncul dari pengamatan bos industri kosmetik",
+      "body": "Saat resesi besar, barang mahal anjlok tapi lipstik malah laku. Alarm ekonomi versi receh?"
+    },
+    {
+      "type": "note",
+      "headline": "Di Indonesia pola yang sama lagi *kelihatan banget*",
+      "body": "Orang nahan beli rumah, mobil, elektronik — tapi jajan kecil tetap lancar jaya. Polanya kayak gini:",
+      "doodle": "squiggle"
+    },
+    {
+      "type": "ui",
+      "headline": "Begini kira-kira polanya kalau digambar",
+      "card_title": "Pola Belanja",
+      "card_meta": "Bulan Ini",
+      "rows": [
+        {"icon": "store", "title": "Belanja besar", "sub": "rumah, mobil, gadget", "tag": "Ditunda", "tone": "warn"},
+        {"icon": "coin", "title": "Jajan kecil", "sub": "kopi, skincare, snack", "tag": "Lancar", "tone": "ok"},
+        {"icon": "chart", "title": "Rasa was-was", "sub": "soal kondisi ekonomi", "tag": "Naik", "tone": "bad"}
+      ],
+      "caption": "Ilustrasi pola belanja secara umum, bukan tangkapan data aplikasi mana pun."
+    },
+    {
+      "type": "note",
+      "headline": "Psikolognya simpel: butuh *reward kecil* yang kerasa instan",
+      "body": "Belanja besar berasa berat dan berisiko. Belanja kecil kasih senang instan, nggak pakai nunggu lama. Tapi ada jebakannya.",
+      "doodle": "spark"
+    },
+    {
+      "type": "note",
+      "headline": "Masalahnya kalau jadi cara *nutupin* stres duit",
+      "body": "Reward kecil itu sehat, asal bukan pelarian dari masalah uang yang lebih besar. Biar nggak kebablasan, ini cara ngeceknya:",
+      "doodle": "none"
+    },
+    {
+      "type": "grid",
+      "stamp": "SIMPAN",
+      "headline": "Cek dulu sebelum checkout lagi",
+      "items": [
+        {"icon": "clock", "text": "Tunggu 24 jam dulu"},
+        {"icon": "coin", "text": "Hitung total jajan sebulan"},
+        {"icon": "check", "text": "Tanya: ini reward atau pelarian?"},
+        {"icon": "heart", "text": "Cari reward gratis juga"}
+      ]
+    },
+    {
+      "type": "cta",
+      "headline": "Biar nggak ketinggalan bahasan kayak gini lagi",
+      "body": "Follow juga, biar pembahasan receh-tapi-penting kayak gini nggak kelewat.",
+      "pill": "Simpan & follow @daekan.app"
+    }
+  ]
+}
