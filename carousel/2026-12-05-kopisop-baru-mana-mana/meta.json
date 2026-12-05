@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-05",
+  "slug": "2026-12-05-kopisop-baru-mana-mana",
+  "type": "follow_save",
+  "feature": null,
+  "cta": "simpan_follow_daekan_app",
+  "hook_angle": "threads_trending",
+  "threads_topic": "Fenomena kedai kopi/kopisop baru yang terus bermunculan di mana-mana, termasuk di jalan-jalan kecil, dan sebagian besar tidak bertahan lama",
+  "threads_signal": "Cluster topik muncul dari 7 akun berbeda yang membahas menjamurnya kopisop baru dalam beberapa hari terakhir, cukup tersebar dan konsisten untuk dianggap genuinely trending (bukan 1-2 akun kebetulan).",
+  "design": "v2",
+  "art": "phone",
+  "slide_types": ["cover", "note", "ui", "note", "stat", "note", "grid", "cta"],
+  "photo_ids": [],
+  "caption_hook": "Kenapa sekarang di mana-mana ada kopisop baru?",
+  "repliz_schedule_id": null
+}
