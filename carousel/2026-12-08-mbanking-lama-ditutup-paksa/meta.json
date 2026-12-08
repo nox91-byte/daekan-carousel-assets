@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-08",
+  "slug": "mbanking-lama-ditutup-paksa",
+  "type": "follow_save",
+  "feature": null,
+  "cta": "follow_save",
+  "hook_angle": "threads_trending",
+  "threads_topic": "Bank tutup aplikasi mobile banking lama, wajib pindah aplikasi baru",
+  "threads_signal": "Cluster keluhan organik dari lebih dari lima akun berbeda dalam 72 jam terakhir soal kendala migrasi aplikasi (OTP gagal masuk, aplikasi macet/nge-lag), dipicu pengumuman resmi penutupan aplikasi lama per 21 Desember 2026",
+  "design": "v2",
+  "art": "tiles",
+  "slide_types": ["cover", "note", "ui", "stat", "note", "note", "grid", "cta"],
+  "photo_ids": [],
+  "caption_hook": "Pengguna BNI, siap-siap — aplikasi mobile banking yang lama bakal resmi ditutup per 21 Desember 2026.",
+  "repliz_schedule_id": null
+}
