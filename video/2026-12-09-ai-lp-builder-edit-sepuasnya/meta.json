@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-09",
+  "slug": "ai-lp-builder-edit-sepuasnya",
+  "feature": "ai_lp_builder",
+  "story_angle": "Putaran keempat AI LP Builder, sudut baru: bayangin kamu terima landing page berupa file HTML, ganti satu kalimat saja harus buka kode dan salah sedikit halaman berantakan (bukan lagi soal waktu bikin LP atau avatar AI); titik balik: AI LP Builder sekali klik, langsung live sebagai halaman di dalam Daekan (bukan file HTML), bisa diedit sepuasnya tanpa buka kode, diproses AI Daekan tanpa bolak-balik ke aplikasi AI lain",
+  "hook": "Landing page sudah jadi, tapi ganti satu kalimat saja pusing?",
+  "caption_hook": "Landing page sudah jadi, tapi ganti satu kalimat saja pusing?",
+  "format": "reel 9:16",
+  "title": "Video Story Daekan AI LP Builder Edit Sepuasnya",
+  "duration_sec": 34.4,
+  "source": "pabrik video motion graphic (Gemini TTS Charon, Whisper, HTML+GSAP, Hyperframes)",
+  "cover_ms": 1600,
+  "buffer_post_id": null
+}
