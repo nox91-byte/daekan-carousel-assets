@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-10",
+  "slug": "harga-beras-telur-ayam-naik",
+  "type": "follow_save",
+  "feature": null,
+  "cta": "simpan_follow_daekan_app",
+  "hook_angle": "threads_trending",
+  "threads_topic": "Harga beras, telur, dan ayam kompak naik menjelang akhir tahun",
+  "threads_signal": "10+ akun berbeda mengeluhkan kenaikan harga beras/telur/ayam dalam window ~30 menit terakhir (sangat segar), saling membandingkan harga di kotanya masing-masing secara organik",
+  "design": "v2",
+  "art": "none",
+  "slide_types": ["cover", "note", "stat", "note", "ui", "note", "note", "grid", "cta"],
+  "photo_ids": [],
+  "caption_hook": "Belanja bulanan kamu kerasa makin berat belakangan ini? Ternyata bukan cuma perasaan kamu doang.",
+  "repliz_schedule_id": null
+}
