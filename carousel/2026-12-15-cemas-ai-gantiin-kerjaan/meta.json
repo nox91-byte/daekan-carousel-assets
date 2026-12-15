@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-15",
+  "slug": "cemas-ai-gantiin-kerjaan",
+  "type": "follow_save",
+  "feature": null,
+  "cta": "simpan_follow_daekan_app",
+  "hook_angle": "threads_trending",
+  "threads_topic": "kecemasan AI gantiin pekerjaan",
+  "threads_signal": "4 akun unik bahas AI gantiin kerjaan dlm 24-48 jam, muncul di beberapa query, sebagian post hari yang sama",
+  "design": "v2",
+  "art": "tiles",
+  "slide_types": ["cover", "note", "ui", "note", "stat", "note", "grid", "cta"],
+  "photo_ids": [],
+  "caption_hook": "Riset global nyebutin orang Indonesia termasuk yang paling cemas kerjaannya bakal digantikan AI, sejajar sama Singapura di angka 76%.",
+  "repliz_schedule_id": null
+}
