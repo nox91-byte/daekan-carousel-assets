@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-19",
+  "slug": "bonus-akhir-tahun-bikin-baper",
+  "type": "follow_save",
+  "feature": null,
+  "cta": "simpan_follow_daekan_app",
+  "hook_angle": "threads_trending",
+  "threads_topic": "Fenomena orang ramai-ramai posting/pamer nominal bonus & rezeki akhir tahun di media sosial, memicu reaksi campur aduk (kagum, baper, insecure, saling bandingin) di linimasa",
+  "threads_signal": "20+ akun berbeda ikut membahas/posting soal bonus akhir tahun yang besar dalam window kurang dari 24 jam, muncul di berbagai query ('bonus akhir tahun', 'viral', 'ramai dibahas') dengan sort RECENT & TOP. Namun web search hari ini TIDAK menemukan sumber berita independen yang mengonfirmasi klaim nominal spesifik (variasi klaim antar akun berkisar 3x-25x gaji, saling tidak konsisten) atau nama perusahaan tertentu yang beredar. Sesuai aturan verifikasi (LANGKAH 3F), carousel ini sengaja TIDAK memakai angka nominal/kelipatan gaji maupun nama perusahaan apa pun — hanya mengangkat fenomena & reaksi sosialnya secara umum, plus tips kelola bonus yang bersifat evergreen/tidak perlu verifikasi eksternal.",
+  "design": "v2",
+  "art": "phone",
+  "slide_types": ["cover", "note", "ui", "note", "stat", "note", "note", "grid", "cta"],
+  "photo_ids": [],
+  "caption_hook": "Linimasa lagi rame banget sama yang pamer bonus akhir tahun — nominalnya bikin geleng-geleng kepala.",
+  "caption": "Linimasa lagi rame banget sama yang pamer bonus akhir tahun — nominalnya bikin geleng-geleng kepala.\n\nDari yang kerja kantoran sampe yang usaha sendiri, bulan-bulan ini emang musimnya bonus & THR cair. Begitu ada yang mulai posting nominalnya, yang lain ikut share juga — jadinya satu linimasa isinya itu doang.\n\nTernyata ini bukan cuma soal pamer. Ada rasa pengen diakui kerja kerasnya kebayar, makanya nominal ditulis gamblang. Tapi di sisi lain, ini juga bikin yang nominalnya beda jauh jadi ngerasa minder sendiri.\n\nDaripada ikut baper, mending fokus ke rezeki yang kamu dapet sendiri: lunasin dulu utang yang berbunga, sisihkan dana darurat, baru sisanya buat senang-senang, dan jangan buru-buru dihabisin semua.\n\nSimpan postingan ini & follow @daekan.app biar nggak ketinggalan obrolan-obrolan kayak gini ke depannya.\n\n#bonusakhirtahun #keuangan #finansial #uangreceh #daekan",
+  "repliz_schedule_id": null,
+  "publish_slot_wib": "2026-12-19T19:53:00+07:00",
+  "publish_slot_utc": "2026-12-19T12:53:00.000Z"
+}
