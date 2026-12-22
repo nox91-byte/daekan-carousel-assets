@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-22",
+  "slug": "pajak-tiket-pesawat-ditanggung-negara",
+  "type": "follow_save",
+  "feature": null,
+  "cta": "simpan_follow_daekan_app",
+  "hook_angle": "threads_trending",
+  "threads_topic": "Keluhan warganet soal mahalnya tiket pesawat domestik menjelang Nataru, bertepatan dengan kebijakan baru PPN tiket kelas ekonomi domestik yang mulai ditanggung penuh oleh pemerintah hari ini (22 Desember 2026)",
+  "threads_signal": "6 akun berbeda mengeluhkan mahalnya tiket pesawat domestik dalam window kurang dari 24 jam (keluhan soal pajak yang hampir menyamai harga tiket, sampai gaji habis buat tiket PP, dan maraknya calo/reseller), ditemukan lewat pencarian 'harga tiket pesawat mahal' sort RECENT. Topik lolos gerbang keamanan (bukan politik/SARA/kriminal/investasi). Fakta pemicu (kebijakan PPN ditanggung pemerintah) diverifikasi hari ini lewat web search dari katadata.co.id dan news.ddtc.co.id: PMK 77/2026, PPN 100% ditanggung pemerintah untuk tarif dasar + fuel surcharge tiket kelas ekonomi domestik, periode pembelian 20 Okt 2026-10 Jan 2027, periode penerbangan 22 Des 2026-10 Jan 2027, bagasi tambahan & pilih kursi tetap kena pajak. Klaim nominal lain yang beredar di satu post Threads (anggaran Rp722 miliar, 3,7 juta penumpang, 'harga turun sampai 12%') TIDAK ditemukan terkonfirmasi di sumber berita manapun yang dicek hari ini, sehingga sengaja TIDAK dipakai di carousel ini sesuai aturan verifikasi (LANGKAH 3F). Kandidat lain yang digugurkan karena gagal filter aman: isu ijazah palsu (politik), kontroversi hijab Fore Coffee (brand accusation/SARA-adjacent, pernah digugurkan juga di run 26 Nov), ucapan Kapolri soal kasus pembunuhan (kriminal/kematian), foto Prabowo sendirian di G20 Miami (politik), kritik 'Gemoy' ke Prabowo (politik), kontroversi pesantren disebut 'cult' (SARA/agama), ucapan Natal heboh (SARA/agama), topik AI gantiin kerjaan (duplikat topik carousel 15 Des), analisis saham IPO RAIN (nasihat investasi), isu transfer pricing/korupsi (politik).",
+  "design": "v2",
+  "art": "tiles",
+  "slide_types": ["cover", "note", "stat", "note", "ui", "note", "grid", "cta"],
+  "photo_ids": [],
+  "caption_hook": "Lagi ramai dibahas banyak orang yang ngeluh soal tiket pesawat yang makin lama makin mahal — eh, ternyata mulai hari ini ada kabar baik buat yang mau pulang kampung atau liburan akhir tahun.",
+  "caption": "Lagi ramai dibahas banyak orang yang ngeluh soal tiket pesawat yang makin lama makin mahal — eh, ternyata mulai hari ini ada kabar baik buat yang mau pulang kampung atau liburan akhir tahun.\n\nPemerintah resmi menanggung penuh pajak (PPN) tiket pesawat kelas ekonomi domestik, berlaku buat penerbangan 22 Desember 2026 sampai 10 Januari 2027, asal tiketnya dibeli paling lambat 10 Januari 2027 juga. Lumayan banget buat kamu yang lagi itung-itung budget mudik atau liburan Nataru.\n\nTapi inget, ini cuma buat tarif dasar sama fuel surcharge-nya kelas ekonomi ya — bagasi tambahan dan milih kursi tetap kena pajak seperti biasa. Jadi sebelum klik beli, cek dulu detail syaratnya biar nggak kelewat momennya.\n\nSimpan postingan ini & follow @daekan.app biar nggak ketinggalan info-info kayak gini lagi.\n\n#tiketpesawat #ppntiketpesawat #nataru2026 #liburanhemat #daekan",
+  "alt_text": [
+    "Poster oranye-hitam bertuliskan ajakan bahwa pajak tiket pesawat ditanggung negara mulai hari ini, dengan tiga ubin ikon pajak, waktu, dan hemat.",
+    "Catatan tulisan tangan menjelaskan bahwa sejak hari ini pajak tiket pesawat tidak perlu dibayar untuk kelas ekonomi domestik pada periode 22 Desember sampai 10 Januari.",
+    "Angka besar 100 persen PPN ditanggung, dengan penjelasan bahwa pajak tiket ekonomi domestik ditanggung penuh oleh pemerintah untuk tarif dasar dan fuel surcharge.",
+    "Catatan tulisan tangan mengingatkan bahwa bagasi tambahan dan pemilihan kursi tetap dikenakan pajak seperti biasa.",
+    "Ilustrasi checklist tiga syarat untuk mendapatkan keringanan pajak tiket: beli di periode tertentu, terbang sesuai jadwal, dan memilih kelas ekonomi.",
+    "Catatan tulisan tangan menyebut kabar ini menguntungkan buat yang mau pulang kampung atau liburan akhir tahun.",
+    "Empat kartu checklist bertanda SIMPAN berisi langkah: beli tiket sebelum 10 Januari, pilih kelas ekonomi, terbang pada periode tertentu, dan catatan bahwa bagasi serta kursi tambahan tetap kena pajak.",
+    "Slide ajakan gelap bertuliskan ajakan menyimpan dan follow akun Daekan di Instagram agar tidak ketinggalan info hemat lainnya."
+  ],
+  "repliz_schedule_id": null,
+  "publish_slot_wib": "2026-12-22T19:53:00+07:00",
+  "publish_slot_utc": "2026-12-22T12:53:00.000Z"
+}
