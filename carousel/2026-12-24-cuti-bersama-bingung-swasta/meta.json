@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-24",
+  "slug": "cuti-bersama-bingung-swasta",
+  "type": "follow_save",
+  "feature": null,
+  "cta": "simpan_follow_daekan_app",
+  "hook_angle": "threads_trending",
+  "threads_topic": "Kebingungan pagi ini soal status libur hari ini (24 Desember) — sebagian kantor sudah tutup sejak kemarin, sebagian masih menyuruh karyawan masuk seperti hari biasa",
+  "threads_signal": "20+ akun berbeda ikut membahas/bercanda soal status cuti bersama hari ini dalam window sangat segar (mayoritas posting dalam 1-2 jam terakhir pagi ini, 24 Des), ditemukan lewat pencarian 'cuti bersama kalender 2027' sort RECENT. Topik lolos gerbang keamanan (bukan politik/SARA/kriminal/kesehatan/investasi — murni fenomena dunia kerja/kalender kantor). Fakta pemicu diverifikasi hari ini (23-24 Des) lewat web search dari kabar24.bisnis.com dan katadata.co.id: Kamis 24 Desember 2026 resmi ditetapkan sebagai cuti bersama Natal via SKB 3 Menteri, namun untuk karyawan swasta cuti bersama TIDAK otomatis berlaku (Diktum keenam SKB menyerahkan ke kebijakan pimpinan masing-masing perusahaan), berbeda dengan ASN yang otomatis libur. Jika kantor menerapkannya, bisa membentuk long weekend 4 hari (24-27 Des). Fakta tambahan yang diverifikasi: di bawah UU Ketenagakerjaan terbaru (UU 27/2026 Pasal 118), penerapan cuti bersama oleh perusahaan tidak lagi memotong jatah cuti tahunan pekerja (beda dari aturan lama). Kandidat lain yang digugurkan: isu Eldest Daughter Syndrome (sinyal mayoritas bahasa Inggris/Korea/Tagalog, bukan signal organik Threads Indonesia yang kuat), iPhone tanpa Touch ID/Face ID (sinyal mayoritas bahasa Inggris, bukan diskusi Threads Indonesia), French parenting (sinyal lemah & campur noise), BPJS aturan 45 hari denda (hanya 1 post, tidak clustered, berbau kesehatan), mosi tidak percaya dewan Takarazuka Jepang (politik luar negeri), kontroversi Persib vs Persebaya soal pemain dipukul (kekerasan), isu cat/Rentokil animal welfare (tuduhan ke brand tertentu), tagar soal kebijakan Anthropic (industri AI, tidak relevan & berpotensi SARA-adjacent terhadap brand tertentu). Banyak hasil pencarian umum ('ramai dibahas', 'viral') ternyata dari akun konten/brand yang memakai template hook berulang ('Lagi ramai dibahas X...') untuk jualan produk, sehingga disaring sesuai aturan filter konten template.",
+  "design": "v2",
+  "art": "none",
+  "slide_types": ["cover", "note", "stat", "ui", "note", "note", "grid", "cta"],
+  "photo_ids": [],
+  "caption_hook": "Hari ini libur apa enggak sih sebenernya?",
+  "repliz_schedule_id": null
+}
