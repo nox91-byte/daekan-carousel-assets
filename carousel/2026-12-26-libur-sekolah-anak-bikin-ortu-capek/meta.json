@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-26",
+  "slug": "libur-sekolah-anak-bikin-ortu-capek",
+  "type": "follow_save",
+  "feature": null,
+  "cta": "simpan_follow_daekan_app",
+  "hook_angle": "threads_trending",
+  "threads_topic": "Orang tua ramai curhat soal capeknya ngurus anak yang lagi libur sekolah panjang akhir tahun — drama rebutan mainan dari pagi, diminta gadget terus-terusan, sampai bingung mau diajak jalan atau di rumah aja karena takut macet pas peak season",
+  "threads_signal": "17+ akun berbeda ikut curhat soal capeknya momen libur sekolah anak dalam window segar (mayoritas posting siang-malam 25 Des sampai dini hari 26 Des, dalam 24 jam terakhir), ditemukan lewat pencarian 'libur sekolah anak di rumah' dan 'libur anak sekolah' sort RECENT. Pola curhat terbagi jelas: sebagian ortu memilih diam di rumah total meski capek ngadepin anak 24/7 (ketiwuawww, auliawibisono, esy_178, 2005.c9), sebagian tetap maksa jalan tapi was-was macet dan desak-desakan di tempat wisata/bandara peak season (pujjii.ast, teman.__.pulang), dan keluhan harian spesifik seperti rebutan mainan/gadget serta drama rumah tangga dadakan (aaaliin__, batiktuan, cindanita_corner, sofya_indahh, smecprime, regina_goldenage). Topik lolos gerbang keamanan (murni fenomena rumah tangga/parenting ringan — bukan politik/SARA/kriminal/kesehatan/investasi/kekerasan). Fakta pemicu diverifikasi hari ini (26 Des) lewat web search dari katadata.co.id dan suara.com: libur sekolah semester ganjil 2026/2027 memang sedang berlangsung serentak di berbagai provinsi sejak pertengahan-akhir Desember 2026, dengan jadwal masuk semester genap bervariasi per provinsi di awal-pertengahan Januari 2027, sehingga anak-anak libur cukup panjang (lebih dari seminggu) bertepatan dengan musim liburan Nataru. Kandidat lain yang digugurkan: cuti tahunan karyawan ga di-acc atasan jelang akhir tahun (cluster besar 15+ akun, tapi temanya terlalu dekat/berpotensi mirip dengan topik 'cuti bersama bingung swasta' yang sudah dipakai 24 Des, sama-sama soal cuti kantor akhir tahun); kembang api/petasan malam tahun baru (sinyal pecah ke banyak sub-obrolan kecil tanpa satu angle tajam, mayoritas cuma tanya rekomendasi lokasi); resolusi tahun baru (terlalu generik, dipakai berulang oleh banyak akun konten setiap akhir tahun, minim angle segar); bug NVIDIA App soal SSD cepat aus (sinyal mayoritas bahasa Mandarin/Jepang/Prancis, bukan diskusi organik Threads Indonesia); gaji ke-13/THR cair (sinyal campur noise topik keuangan pribadi, berpotensi masuk kategori isu finansial sensitif). Banyak hasil pencarian umum ('ramai dibahas', 'viral', 'trending') ternyata dari akun konten/brand yang memakai template hook berulang untuk jualan produk, sehingga disaring sesuai aturan filter konten template.",
+  "design": "v2",
+  "art": "phone",
+  "slide_types": ["cover", "note", "ui", "note", "stat", "note", "grid", "cta"],
+  "photo_ids": [],
+  "caption_hook": "Hari ke berapa nih libur anak sekolah di rumah kamu?",
+  "repliz_schedule_id": null
+}
