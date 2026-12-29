@@ -1,0 +1,100 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "RAME DIOMONGIN AKHIR TAHUN",
+   "headline": "Resolusi tahun baru kamu *itu-itu lagi* ya?",
+   "art": {
+    "kind": "tiles",
+    "icons": ["store", "chart", "clock"],
+    "labels": ["Toko", "Untung", "Cepat"]
+   }
+  },
+  {
+   "type": "note",
+   "headline": "Iya, *banyak banget* yang ngerasa gitu",
+   "body": "Linimasa lagi rame orang nulis ulang resolusi taun lalu yang belum kesampaian. Polanya mirip tiap taun."
+  },
+  {
+   "type": "note",
+   "headline": "Biasanya bukan soal niat, tapi *jalan sendirian*",
+   "body": "Pas bingung mulai dari mana atau mentok di tengah jalan, nggak ada yang diajak diskusi."
+  },
+  {
+   "type": "ui",
+   "headline": "Makanya *nggak perlu jalan sendirian* lagi",
+   "card_title": "Daekan X",
+   "card_meta": "Komunitas Gratis",
+   "rows": [
+    {
+     "icon": "chart",
+     "title": "Sharing Progress",
+     "sub": "Cerita progress bareng member lain",
+     "tag": "Gratis",
+     "tone": "ok"
+    },
+    {
+     "icon": "check",
+     "title": "Tanya Jawab",
+     "sub": "Kendala dibahas bareng-bareng",
+     "tag": "Gratis",
+     "tone": "ok"
+    },
+    {
+     "icon": "star",
+     "title": "Update & Tips",
+     "sub": "Info bisnis digital terbaru",
+     "tag": "Gratis",
+     "tone": "ok"
+    }
+   ],
+   "caption": "Ilustrasi konsep ruang komunitas, bukan tampilan asli aplikasi."
+  },
+  {
+   "type": "stat",
+   "big": "Gratis",
+   "label": "SELAMANYA",
+   "headline": "Daekan X itu *gratis*, nggak pake biaya",
+   "body": "Nggak perlu bayar buat ikutan, nanya, atau sharing progress."
+  },
+  {
+   "type": "note",
+   "headline": "Ada yang bisa diajak *mulai bareng*",
+   "body": "Banyak member lain juga lagi mulai usaha sampingan dari nol, bukan cuma kamu sendiri."
+  },
+  {
+   "type": "note",
+   "headline": "Resolusi tahun ini, biar *beneran jalan*",
+   "body": "Tinggal gabung, nggak perlu nunggu 'siap banget' dulu buat mulai."
+  },
+  {
+   "type": "grid",
+   "stamp": "SIMPAN",
+   "headline": "4 langkah *gabung komunitasnya*",
+   "items": [
+    {
+     "icon": "check",
+     "text": "Buka community.daekan.id"
+    },
+    {
+     "icon": "store",
+     "text": "Gabung grup komunitasnya"
+    },
+    {
+     "icon": "chart",
+     "text": "Kenalan & cerita resolusimu"
+    },
+    {
+     "icon": "star",
+     "text": "Mulai jalanin bareng-bareng"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "headline": "Jadiin resolusi ini yang *beneran kesampaian*",
+   "body": "Nggak perlu mulai sendirian. Gabung komunitasnya, mulai bareng-bareng.",
+   "pill": "Gabung community.daekan.id  →"
+  }
+ ]
+}
