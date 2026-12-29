@@ -9,7 +9,17 @@
   "threads_signal": "Lebih dari 8 akun berbeda (a.l. ceritasi.nana, fajar_baristamagang, fadhillahzj, ceritabundamey, fitriani_sakka, stamphabits, ardhiafteroffice, sukaroastingsneakers) posting organik soal resolusi tahun baru/evaluasi akhir tahun dalam window kurang dari 24 jam (muncul lewat pencarian 'resolusi tahun baru' sort RECENT, sebagian besar posting dini hari 29 Des 2026 WIB). Topik lolos gerbang keamanan (bukan politik/SARA/kriminal/investasi/kesehatan) karena murni refleksi personal akhir tahun. Kandidat lain yang digugurkan karena gagal filter aman: kontroversi konser BTS di GBK (SARA/agama, drama fandom), kasus pengeroyokan Silva Nur Intania Putri & dugaan nepotisme polisi (kriminal, melibatkan anak di bawah umur), penipuan reseller 'GU celana ball' dengan data pribadi korban & pelaku (kriminal/data pribadi), isu transfer pricing Danantara (politik/ekonomi pemerintah), ramai IPO (nasihat investasi), putusan MK soal anggaran MA (politik/hukum). Topik 'macet/libur akhir tahun' juga muncul tapi terlalu mirip carousel 26 Des & 19 Des, sehingga dipilih sudut resolusi yang belum pernah dipakai. Tidak ada klaim angka/statistik eksternal yang dipakai di carousel ini (semua angka dalam carousel, '3' dan '4', adalah hitungan internal langkah, bukan data riset pihak ketiga).",
   "design": "v2",
   "art": "tiles",
-  "slide_types": ["cover", "note", "note", "ui", "stat", "note", "note", "grid", "cta"],
+  "slide_types": [
+    "cover",
+    "note",
+    "note",
+    "ui",
+    "stat",
+    "note",
+    "note",
+    "grid",
+    "cta"
+  ],
   "photo_ids": [],
   "caption_hook": "Udah mulai mikirin resolusi 2027 belum? Soalnya lagi rame nih di linimasa — banyak yang ngaku resolusinya sama persis kayak tahun lalu, dan lagi-lagi belum kesampaian.",
   "caption": "Udah mulai mikirin resolusi 2027 belum? Soalnya lagi rame nih di linimasa — banyak yang ngaku resolusinya sama persis kayak tahun lalu, dan lagi-lagi belum kesampaian.\n\nTernyata biasanya bukan soal niat yang kurang, tapi karena ngejalaninnya sendirian. Pas bingung mulai dari mana atau mentok di tengah jalan, nggak ada tempat buat diskusi, jadi ya gampang nyerah lagi.\n\nMakanya tahun ini coba cara beda: gabung Daekan X, komunitas gratis buat sharing progress, tanya-tanya kendala, dan dapet info seputar bisnis digital bareng member lain yang juga lagi mulai dari nol.\n\nBiar resolusi usaha sampinganmu nggak cuma jadi niat doang lagi. Gabung komunitasnya di community.daekan.id.\n\n#resolusi2027 #usahasampingan #komunitasbisnis #bisnisdigital #daekan",
@@ -24,7 +34,7 @@
     "Empat kartu checklist bertanda SIMPAN: buka community.daekan.id, gabung grup komunitas, kenalan dan cerita resolusi, lalu mulai jalan bareng-bareng.",
     "Slide ajakan gelap bertuliskan ajakan menjadikan resolusi ini benar-benar kesampaian dengan bergabung ke community.daekan.id."
   ],
-  "repliz_schedule_id": null,
+  "repliz_schedule_id": "6b33075f8b131fac715c6de6",
   "publish_slot_wib": "2026-12-29T19:53:00+07:00",
   "publish_slot_utc": "2026-12-29T12:53:00.000Z"
 }
