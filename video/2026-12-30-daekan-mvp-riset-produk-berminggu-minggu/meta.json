@@ -1,0 +1,15 @@
+{
+  "title": "Video Story Daekan MVP Riset Produk Berminggu-minggu",
+  "date": "2026-12-30",
+  "slug": "daekan-mvp-riset-produk-berminggu-minggu",
+  "feature": "daekan_mvp",
+  "story_angle": "Sudut baru Daekan MVP: bayangin kamu sudah riset produk berminggu-minggu, tiap malam buka tab baru dan bandingin ide lalu ragu lagi, akhirnya belum ada satu pun halaman jualan yang jadi (bukan lagi soal Plan B, job hugging, kelas menengah, tren GTA 6 atau cloud cake); titik balik: Daekan MVP, tagline Belum Punya Produk? Di Daekan Itu Bukan Masalah, line-up diperbarui tiap Senin berisi produk yang sudah ditesting tim Daekan dan hasilnya winning, tinggal pilih lalu mulai jualan",
+  "hook": "Sudah riset produk berminggu-minggu, tapi tetap belum ketemu yang cocok?",
+  "caption_hook": "Riset produk berminggu-minggu tapi belum ketemu? Ada jalan lain.",
+  "format": "reel 9:16",
+  "cover_ms": 1600,
+  "duration_s": 32.7,
+  "source": "pabrik video motion graphic (Gemini TTS Charon + Whisper + Hyperframes), mockup UI buatan sendiri (produk fiktif)",
+  "buffer_post_id": null,
+  "scheduled_at": "2026-12-30T12:00:00+07:00"
+}
