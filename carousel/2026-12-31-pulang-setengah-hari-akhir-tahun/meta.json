@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-31",
+  "slug": "pulang-setengah-hari-akhir-tahun",
+  "type": "follow_save",
+  "feature": null,
+  "cta": "simpan_follow_daekan_app",
+  "hook_angle": "threads_trending",
+  "threads_topic": "Hari terakhir kerja di 2026 (31 Desember) — rame-rame orang cerita soal pulang kerja setengah hari hari ini, sebagian masih full day",
+  "threads_signal": "50+ akun berbeda membahas topik ini dalam window sangat segar (mayoritas posting 00:00-01:00 UTC pagi ini, 31 Des, dalam 1 jam menjelang riset), ditemukan lewat pencarian 'hari terakhir kerja', 'masih kerja akhir tahun', dan 'pulang setengah hari' sort RECENT. Lolos gerbang keamanan (murni fenomena dunia kerja/kalender kantor, bukan politik/SARA/kriminal/kesehatan/investasi). Diverifikasi via web search: artikel katadata.co.id, cnnindonesia.com, cnbcindonesia.com soal pola kerja fleksibel (WFA) untuk ASN/TNI/Polri tanggal 29-31 Desember 2026, dan 31 Desember 2026 tidak masuk cuti bersama resmi (beda dari cuti bersama 24-27 Des yang sudah dipakai di carousel sebelumnya) sehingga banyak kantor swasta menerapkan kebijakan sendiri (sebagian pulang cepat/setengah hari). Kandidat lain yang digugurkan: 'resolusi 2027' (sinyal sangat besar tapi terlalu generik & konsepnya tumpang tindih dengan carousel daekan-x-resolusi-usaha-sampingan 29 Des), rendang vs Malaysia (viral tapi berisiko SARA/nasionalisme lintas negara), kasus kriminal Silva Nur Intania Putri (dikeluarkan - kekerasan/kematian), kontroversi baiat LDII (dikeluarkan - SARA/agama), BTS konser & drama fandom (dikeluarkan - drama/tuduhan), bank Rp597 miliar & Jhonlin/Amran Sulaiman (dikeluarkan - kriminal/politik), Cuba-AS drone (dikeluarkan - konflik internasional), review-bomb Hokben/No Viral No Action (dikeluarkan - tuduhan ke brand tertentu), cuti tahunan hangus (sinyal lebih lemah & tersebar, kurang terklaster dibanding topik utama).",
+  "design": "v2",
+  "art": "none",
+  "slide_types": ["cover", "note", "stat", "ui", "note", "note", "grid", "cta"],
+  "photo_ids": [],
+  "caption_hook": "Hari terakhir kerja di 2026, dan linimasa penuh cerita yang sama.",
+  "repliz_schedule_id": null
+}
