@@ -1,0 +1,16 @@
+{
+  "date": "2027-01-02",
+  "slug": "balik-kerja-libur-panjang",
+  "type": "follow_save",
+  "feature": null,
+  "cta": "simpan_follow_daekan_app",
+  "hook_angle": "threads_trending",
+  "threads_topic": "Rame-rame orang curhat masih berat buat balik kerja di hari pertama/kedua tahun baru, padahal libur panjang sudah resmi habis",
+  "threads_signal": "7+ akun berbeda (a.l. teguhckw, 12.005.06, k_z16z, dadan_unitizedteam, oyokeren, evrynto, githa_0212) curhat soal masih males/berat balik kerja setelah libur panjang tahun baru, dalam window sangat segar (mayoritas posting dalam 1 jam terakhir pagi ini, 2 Jan 2027 WIB), ditemukan lewat 3 query berbeda ('masuk kerja lagi habis libur', 'libur panjang udah habis', 'males balik kerja') sort RECENT. Topik lolos gerbang keamanan (murni fenomena dunia kerja, bukan politik/SARA/kriminal/kesehatan/investasi). Fakta pendukung diverifikasi hari ini lewat web search: psikolog IPB University (Nur Islamiah, M.Psi., Ph.D.) menyebut fenomena ini 'post-holiday blues', menyarankan mulai kerja bertahap dengan teknik pomodoro (25 menit fokus, 5 menit istirahat) di hari-hari pertama, merapikan meja kerja, dan mencatat momen-momen menyenangkan liburan (sumber: goodnewsfromindonesia.id). Istilah terkait lain yang juga ditemukan: 'holiday hangover' (idntimes.com). Tidak ada klaim jumlah/statistik lain yang dipakai selain angka teknik pomodoro yang terverifikasi ini. Kandidat lain yang digugurkan: 'resolusi 2027' (terlalu generik & mirip konsep carousel daekan-x-resolusi-usaha-sampingan 29 Des), 'AI Agent vs Chatbot' (sinyal cuma 2 akun, kurang dari syarat minimal 3), 'pajak afiliate TikTok 0,5%' (sinyal lemah, hasil pencarian lanjutan didominasi spam/promosi bukan diskusi organik), 'cuti tahunan hangus' (sinyal campur noise, tidak terklaster jelas).",
+  "design": "v2",
+  "art": "phone",
+  "slide_types": ["cover", "note", "stat", "note", "ui", "note", "note", "grid", "cta"],
+  "photo_ids": [],
+  "caption_hook": "Pagi ini banyak banget yang curhat masih berat buat balik kerja, padahal libur panjang tahun baru udah resmi abis dari kemarin.",
+  "repliz_schedule_id": null
+}
